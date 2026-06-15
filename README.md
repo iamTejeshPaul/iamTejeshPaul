@@ -1,133 +1,165 @@
-<div align="center">
-  <h1>Hi, I'm Perumal Tejesh Paul 👋</h1>
-  <p><strong>Aspiring Software Developer — Full-Stack Web & Mobile | AI Enthusiast | Cloud-First Practitioner</strong></p>
-  <p>
-    <a href="mailto:iamtejeshpaul@gmail.com">iamtejeshpaul@gmail.com</a> ·
-    <a href="tel:+917780172337">+91 77801 72337</a> ·
-    Visakhapatnam, India ·
-    <a href="https://www.linkedin.com/in/iamtejeshpaul/">linkedin.com/in/iamtejeshpaul</a>
-  </p>
-  <p>
-    <!-- Replace these badge links with your build/test coverage when available -->
-    <img src="https://img.shields.io/badge/Stack-React%2FNext.js%20%7C%20Firebase-blue" alt="Stack">
-    <img src="https://img.shields.io/badge/Status-Open%20to%20Work-success" alt="Open to Work">
-  </p>
-</div>
+# Hi, I'm Perumal Tejesh Paul 👋
+
+### Full-Stack Web Developer | React.js Developer | AI Integration Enthusiast
+
+📍 Visakhapatnam, India
+📧 [iamtejeshpaul@gmail.com](mailto:iamtejeshpaul@gmail.com)
+📱 +91 77801 72337
+🔗 LinkedIn: https://linkedin.com/in/iamtejeshpaul
 
 ---
 
-> **Executive summary:** I am an outcome-driven software developer building scalable UI-first applications with modern stacks (React, Next.js, React Native, Firebase) and an appetite for generative AI, analytics, and cloud automation. I ship pragmatic solutions end-to-end — from product-grade frontends to data visualizations and automated reporting. (Resume source: internal profile). :contentReference[oaicite:0]{index=0}
+## About Me
+
+I'm a Full-Stack Web Developer with experience building responsive and scalable web applications using React.js, Next.js, TypeScript, Node.js, Express.js, MongoDB, and REST APIs.
+
+I enjoy developing modern web applications, integrating AI-powered features, and creating intuitive user experiences. I have hands-on experience in frontend development, backend integration, authentication systems, database management, and API development.
 
 ---
 
-## What I do (in plain terms)
-I deliver production-capable, cloud-first web and mobile applications with clear UX and measurable business impact. I combine front-end craftsmanship with backend integrations (Firebase / REST), analytics dashboards (Power BI / Matplotlib) and automation for reporting and operations. I am results-focused: design, implement, iterate, and measure.
+## Tech Stack
+
+### Frontend
+
+* React.js
+* Next.js
+* TypeScript
+* JavaScript (ES6+)
+* Tailwind CSS
+* HTML5
+* CSS3
+* React Native
+
+### Backend
+
+* Node.js
+* Express.js
+* Python
+* REST APIs
+
+### Database
+
+* MongoDB
+* MySQL
+* Firebase Firestore
+
+### Tools
+
+* Git
+* GitHub
+* Postman
+* VS Code
+* Firebase
+* Vercel
+* Netlify
+
+### AI & Automation
+
+* OpenAI API
+* Gemini API
+* Prompt Engineering
+* Machine Learning Fundamentals
+* Deep Learning Fundamentals
 
 ---
 
-## Core Competencies
-- **Frontend:** React, Next.js, React Native, TypeScript/JavaScript, HTML5, CSS3, Tailwind
-- **Backend & Cloud:** Firebase (Auth, Firestore, Cloud Functions, Storage), basic AWS/GCP/Azure exposure
-- **Data & Visualization:** SQL, Power BI, Matplotlib, Seaborn
-- **AI & ML:** Generative AI, prompt engineering, ML basics for analytics
-- **Languages & Tools:** Python, C, C#, Git, REST APIs, JSON, Dev tooling (VS Code)
-- **Multimedia:** DaVinci Resolve, Adobe Premiere Pro (video/content pipeline)
+## Experience
+
+### Junior Engineer
+
+**Edge 2 Systems Private Limited**
+*Jan 2026 – Present*
+
+* Developed responsive web applications using React.js, Next.js, JavaScript, HTML5, CSS3, and REST APIs.
+* Built reusable UI components and optimized frontend performance.
+* Collaborated with backend teams for API integration, debugging, testing, and deployment.
+* Contributed to Remote Systems Support (ReSS) solutions.
+
+### Data & Python Developer Intern
+
+**L&T EduTech**
+*Jun 2024 – Aug 2024*
+
+* Developed Python scripts for data preprocessing and reporting.
+* Designed SQL queries for data extraction and transformation.
+* Created dashboards and visualizations using Python libraries.
 
 ---
 
-## Professional Snapshot
-**Freelance Web Developer** — Aug 2024 – Present  
-Delivered multiple client projects focusing on reactive UI, Firebase-auth workflows, and cloud deployment. Implemented role-based access, file storage, and performant page architectures.
+## Featured Projects
 
-**LNT EduTech (Industry Program)** — Jun 2024 – Aug 2024  
-Worked on data preprocessing and model evaluation; built visual dashboards to extract business KPIs.
+### Zenith Task Manager
 
-**Info Allies (Embedded Systems Intern)** — Oct 2023 – Nov 2023  
-Embedded solutions and low-level debugging; practical exposure to microcontroller interfacing.
+**React.js • TypeScript • Node.js • Express.js • MongoDB**
 
-(Full profile & contact details referenced from my resume). :contentReference[oaicite:1]{index=1}
+* Full-stack task management platform with Kanban boards.
+* JWT authentication and role-based access.
+* Dashboard analytics, filtering, search, and task tracking.
+* REST API integration and responsive UI.
 
----
+### AI-Powered Resume Builder
 
-## Select Projects (high-impact)
-> Each project below is engineered to be production-ready. Links are placeholders — replace them with your live demos / repos.
+**React.js • Firebase • OpenAI API**
 
-- **Edge2Systems — Attendance Software**  
-  Next.js + Firebase attendance management with automated monthly reporting, analytics dashboard, and role-based access.
+* Generates and optimizes resume content using AI.
+* Real-time preview and PDF export functionality.
+* Secure authentication and user management.
 
-- **E-Commerce Platform**  
-  Full-featured storefront with admin CMS built using Next.js, TypeScript, TailwindCSS and Firebase (orders, product management, auth).
+### AI Finance Manager
 
-- **Portfolio Website**  
-  React + TypeScript portfolio with gated admin area and dynamic content management via Firebase.
+**React Native • Expo • Firebase**
 
-- **AI Resume Builder**  
-  Web app that generates ATS-friendly resumes using generative models and template-driven output. Exports in PDF/Doc formats.
+* Mobile finance tracking application.
+* Expense analytics and financial insights.
+* Authentication and real-time data management.
 
-- **AI Travel Planner**  
-  Next.js + Firebase service that provides personalized itineraries using prompt-driven recommendations.
+### E-Commerce Admin Dashboard
 
-- **Finance Manager (Mobile)**  
-  Expo + Firebase app with ML-based expense behavior analysis and interactive visual reports.
+**Next.js • React.js • Tailwind CSS**
 
-(For each of the above, include a link to the GitHub repo or live demo for high-conversion profile views.)
+* Product management dashboard.
+* REST API integration.
+* Dynamic routing and reusable components.
 
----
+### Portfolio Website
 
-## Education
-- **B.Tech — Computer Science**, Dr. Lankapalli Bullayya College (2021–2025) — CGPA: 7.23. :contentReference[oaicite:2]{index=2}
+**React.js • TypeScript • Firebase**
 
----
-
-## Certifications & Continuous Learning
-I pursue practical certifications that improve delivery velocity and product quality:
-- Generative AI Foundations (upGrad + Microsoft)  
-- Google AI Essentials (Coursera)  
-- LinkedIn Learning: DaVinci Resolve, SQL, Prompt Engineering  
-- Microsoft Technology Associate — HTML Fundamentals  
-- Power BI & Analytics workshops
-
-(Complete certification list available on my resume). :contentReference[oaicite:3]{index=3}
+* Responsive portfolio website.
+* Reusable UI components.
+* Firebase hosting and deployment.
 
 ---
 
-## How I like to work — process & expectations
-- **Iterative delivery:** ship a minimum viable feature fast, then iterate with metrics.  
-- **User-centered UX:** design screens that reduce friction and increase conversion.  
-- **Cloud-native:** prefer managed services (Firebase) for auth, storage, and serverless compute to accelerate time-to-market.  
-- **Automated reporting:** use scheduled exports and dashboards for stakeholder visibility.
+## Certifications
+
+* Google AI Essentials – Coursera
+* Generative AI Foundations – upGrad + Microsoft
+* Learning SQL Programming – LinkedIn Learning
+* HTML Application Development Fundamentals – Microsoft
+* HTML & CSS for Beginners – Infosys
+* Information Technology Industry Certification – L&T EduTech
 
 ---
 
-## Get in touch / Collaboration
-I am actively accepting freelance and full-time opportunities that align with cloud-native web/mobile development and AI-enabled product work.
+## Current Focus
 
-- Email: iamtejeshpaul@gmail.com  
-- Phone/WhatsApp: +91 77801 72337  
-- LinkedIn: https://www.linkedin.com/in/iamtejeshpaul/  
-(Resume used to craft this profile: Tejesh_Resume_WebDev.pdf). :contentReference[oaicite:4]{index=4}
-
----
-
-## How to use this repo (suggested)
-1. Fork this profile README and replace placeholder project links with live demo URLs and repository links.  
-2. Add a `projects/` directory with short READMEs for each highlighted project (architecture, stack, run instructions).  
-3. Include a `static/` folder for screenshots and a `/demo` branch for deployable builds.  
-4. Add CI badges (GitHub Actions) and a `LICENSE` (MIT recommended for personal portfolios).
+* Full-Stack Development
+* React.js & Next.js
+* AI-Powered Applications
+* API Development & Integration
+* Modern Web Technologies
 
 ---
 
-## Contribution & Open Source
-I welcome collaboration on front-end, cloud automation, and AI tooling. If you want to contribute:
-- Open an issue describing the enhancement.
-- Submit a PR with a clear description, tests, and documentation updates.
-- For design/UX changes, include before/after screenshots.
+### Open to Opportunities
 
----
+I'm actively looking for opportunities in:
 
-## Final note — straight talk
-I build deliverables that move the needle: high-quality UI, measurable analytics, and operational automation. If you want fast, clean implementations with a cloud-first posture and a focus on impact, let's collaborate.
+* Frontend Development
+* Full-Stack Development
+* React.js Development
+* Web Development
+* AI Integration Development
 
----
-
-*This README was generated and aligned to the candidate profile contained in the uploaded resume.* :contentReference[oaicite:5]{index=5}
+Feel free to connect or collaborate!
