@@ -4,7 +4,6 @@
 
 📍 Visakhapatnam, India
 📧 [iamtejeshpaul@gmail.com](mailto:iamtejeshpaul@gmail.com)
-📱 +91 77801 72337
 🔗 LinkedIn: https://linkedin.com/in/iamtejeshpaul
 
 ---
